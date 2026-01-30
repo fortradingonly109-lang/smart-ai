@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "username": "Xtreme",
+      "password": "Xtremeboy",
+      "role": "admin",
+      "balance": 0,
+      "status": "active",
+      "investments": [],
+      "transactions": []
+    }
+  ],
+  "plans": [
+    { "id": "basic", "name": "Basic AI Plan", "min": 2000, "roi": "5% Daily", "duration": "30 Days" },
+    { "id": "pro", "name": "Pro AI Plan", "min": 5000, "roi": "7% Daily", "duration": "45 Days" },
+    { "id": "elite", "name": "Elite AI Plan", "min": 10000, "roi": "10% Daily", "duration": "60 Days" }
+  ],
+  "testimonials": []
+}
